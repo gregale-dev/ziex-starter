@@ -1,0 +1,10 @@
+const zx = @import("zx");
+
+pub fn Page(page: zx.Page) !zx.Component {
+    return (
+        <main @allocator={page.arena}>
+            <h1>Waterfront walks</h1>
+            <a href="/pier">Take the pier route</a>
+        </main>
+    );
+}

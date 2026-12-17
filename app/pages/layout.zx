@@ -1,0 +1,17 @@
+const zx = @import("zx");
+
+pub fn Layout(layout: zx.Layout, children: zx.Component) zx.Component {
+    return (
+        <html @allocator={layout.arena} lang="en">
+            <head>
+                <meta charset="UTF-8" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                <title>Waterfront walks</title>
+                <link rel="stylesheet" href="/walks.css" />
+            </head>
+            <body>
+                {children}
+            </body>
+        </html>
+    );
+}
